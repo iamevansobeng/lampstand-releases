@@ -20,8 +20,9 @@ From the latest release, pick one:
 
 Needs Windows 10 or 11, 64-bit. 4 GB of memory is plenty; 2 GB works.
 
-If Windows says "Windows protected your PC", choose **More info → Run anyway**. (This goes away
-once the downloads are signed.)
+If Windows says "Windows protected your PC", choose **More info → Run anyway**. Windows shows this
+because Lampstand is free and has no paid signing certificate, so it may appear again with a new
+version. Only download Lampstand from this page.
 
 ## First steps
 
